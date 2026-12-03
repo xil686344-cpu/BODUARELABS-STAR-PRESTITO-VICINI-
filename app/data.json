@@ -1,0 +1,7 @@
+{
+  "objects": [
+    {"id": "trapano", "name": "Trapano avvitatore", "owner": "Scala B"},
+    {"id": "scala", "name": "Scala 5 gradini", "owner": "Marco"},
+    {"id": "idropulitrice", "name": "Idropulitrice", "owner": "Anna"}
+  ]
+}
