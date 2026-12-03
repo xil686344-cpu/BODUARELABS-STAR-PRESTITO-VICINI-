@@ -7,9 +7,9 @@
 Oggetti di quartiere con prenotazioni: trapano, scala, idropulitrice.
 Prenota, restituisci, vedi cosa è libero oggi. Offline PC/Mac/iOS/Android.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-it.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-it.png)
 
 ## Come funziona
 
