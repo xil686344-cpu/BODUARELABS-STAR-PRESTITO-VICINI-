@@ -6,9 +6,9 @@
 
 Objets du voisinage avec réservations : perceuse, échelle, nettoyeur haute pression. Réserve, rends, vois quoi est libre aujourd'hui. Hors-ligne.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-fr.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-fr.png)
 
 ## Comment ça marche
 
