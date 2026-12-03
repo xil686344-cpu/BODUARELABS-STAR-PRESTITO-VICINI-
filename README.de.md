@@ -6,9 +6,9 @@
 
 Gegenstände aus der Nachbarschaft mit Reservierung: Bohrer, Leiter, Hochdruckreiniger. Reservieren, zurückgeben, sehen was heute frei ist. Offline.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-de.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-de.png)
 
 ## Wie es funktioniert
 
