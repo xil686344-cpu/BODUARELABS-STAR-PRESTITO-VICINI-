@@ -6,9 +6,9 @@
 
 Objetos del vecindario con reservas: taladro, escalera, hidrolimpiadora. Reserva, devuelve, mira qué hay libre hoy. Sin conexión.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-es.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-es.png)
 
 ## Cómo funciona
 
